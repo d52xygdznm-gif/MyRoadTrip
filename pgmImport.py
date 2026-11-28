@@ -10,7 +10,10 @@ from toga.dialogs import OpenFileDialog
 from toga.style import Pack
 from toga.style.pack import COLUMN
 
-from pgmParam import database_path
+try:
+    from .pgmParam import database_path
+except ImportError:
+    from pgmParam import database_path
 
 
 @dataclass

@@ -9,7 +9,10 @@ from toga.dialogs import SelectFolderDialog
 from toga.style import Pack
 from toga.style.pack import COLUMN
 
-from pgmParam import database_path
+try:
+    from .pgmParam import database_path
+except ImportError:
+    from pgmParam import database_path
 
 
 def load_routes(path: Path) -> list[tuple[int, str]]:

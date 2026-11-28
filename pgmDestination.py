@@ -10,7 +10,10 @@ from toga.sources import AccessorColumn, ListSource
 from toga.style import Pack
 from toga.style.pack import COLUMN, ROW
 
-from pgmParam import database_path
+try:
+    from .pgmParam import database_path
+except ImportError:
+    from pgmParam import database_path
 
 
 DESTINATION_ACCESSORS = ("RecordID", "DestCodeID", "DestName")

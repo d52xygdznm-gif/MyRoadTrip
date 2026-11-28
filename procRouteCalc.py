@@ -7,7 +7,10 @@ import sqlite3
 import sys
 from collections.abc import Callable
 
-from procLibrary import add_days_to_date, get_route_info
+try:
+    from .procLibrary import add_days_to_date, get_route_info
+except ImportError:
+    from procLibrary import add_days_to_date, get_route_info
 
 
 SCRIPT_DIR = Path(__file__).resolve().parent
