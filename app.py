@@ -21,8 +21,12 @@ from toga.style import Pack
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-# Damit "from pgmParam import database_path" in den Programmen funktioniert
-if BASE_DIR not in sys.path:
+# Im Briefcase-Paket (Linux/Android) ist dieser Code Teil des Pakets mrt23;
+# die pgm*-Module werden dann ueber Paket-Imports geladen statt ueber Dateipfade.
+PACKAGE = __package__ or None
+
+# Nur im losen Datei-Modus: damit "from pgmParam import database_path" funktioniert
+if not PACKAGE and BASE_DIR not in sys.path:
     sys.path.insert(0, BASE_DIR)
 
 # Menue-Struktur: (Bezeichnung oberste Ebene, [(Eintrag, Programmdatei), ...])
@@ -48,10 +52,23 @@ def program_path(filename):
     return os.path.join(BASE_DIR, filename)
 
 
+def module_available(filename):
+    name = os.path.splitext(filename)[0]
+    if PACKAGE:
+        try:
+            return importlib.util.find_spec(f".{name}", PACKAGE) is not None
+        except (ImportError, ValueError):
+            return False
+    return os.path.isfile(program_path(filename))
+
+
 def load_module(filename):
     name = os.path.splitext(filename)[0]
+    if PACKAGE:
+        return importlib.import_module(f".{name}", PACKAGE)
     spec = importlib.util.spec_from_file_location(name, program_path(filename))
     module = importlib.util.module_from_spec(spec)
+    sys.modules[name] = module
     spec.loader.exec_module(module)
     return module
 
@@ -95,7 +112,7 @@ class RoutenApp(toga.App):
         for order, (title, items) in enumerate(MENU, start=1):
             group = Group(title, order=order)
             for pos, (label, filename) in enumerate(items, start=1):
-                available = os.path.isfile(program_path(filename))
+                available = module_available(filename)
                 commands.append(
                     Command(
                         self._make_handler(label, filename),

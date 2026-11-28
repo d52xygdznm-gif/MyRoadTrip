@@ -11,9 +11,14 @@ from toga.sources import AccessorColumn, ListSource
 from toga.style import Pack
 from toga.style.pack import COLUMN, ROW
 
-from pgmDestination import map_url, webpage_url
-from pgmParam import database_path
-from procRouteCalc import calculate_route
+try:
+    from .pgmDestination import map_url, webpage_url
+    from .pgmParam import database_path
+    from .procRouteCalc import calculate_route
+except ImportError:
+    from pgmDestination import map_url, webpage_url
+    from pgmParam import database_path
+    from procRouteCalc import calculate_route
 
 
 NO_RESERVATION = "Keine Angabe"
