@@ -1,0 +1,203 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "RTDCode": 1277,
+        "RTDName": "Nordstadt Karlsruhe",
+        "RTDeSequence": 1,
+        "RTDeVisitDate": "25.09.2026",
+        "RTDeRestDays": null,
+        "RTDeTravelDays": null,
+        "RTDeRelaxDays": null,
+        "RTDeDistance": null,
+        "RTDRemark": "WoMo Heimat",
+        "RTDeRestDate": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.3910029,
+          49.0267603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "RTDCode": 1063,
+        "RTDName": "Camping Binau am Neckar",
+        "RTDeSequence": 2,
+        "RTDeVisitDate": "",
+        "RTDeRestDays": null,
+        "RTDeTravelDays": null,
+        "RTDeRelaxDays": null,
+        "RTDeDistance": 141.0,
+        "RTDRemark": "Neckarausflüge",
+        "RTDeRestDate": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.56894,
+          49.364488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "RTDCode": 1059,
+        "RTDName": "Burg Hornberg",
+        "RTDeSequence": 3,
+        "RTDeVisitDate": "",
+        "RTDeRestDays": null,
+        "RTDeTravelDays": null,
+        "RTDeRelaxDays": null,
+        "RTDeDistance": 15.0,
+        "RTDRemark": "Görtz von Berchlichingen",
+        "RTDeRestDate": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.458225,
+          49.3140209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "RTDCode": 1169,
+        "RTDName": "Hanspeter Fernkorn",
+        "RTDeSequence": 4,
+        "RTDeVisitDate": "",
+        "RTDeRestDays": null,
+        "RTDeTravelDays": null,
+        "RTDeRelaxDays": null,
+        "RTDeDistance": 47.0,
+        "RTDRemark": "Alter Freund",
+        "RTDeRestDate": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.791492,
+          49.4846183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "RTDCode": 1385,
+        "RTDName": "Stellplatz Coburg, Vesteblick",
+        "RTDeSequence": 5,
+        "RTDeVisitDate": "",
+        "RTDeRestDays": null,
+        "RTDeTravelDays": null,
+        "RTDeRelaxDays": null,
+        "RTDeDistance": 186.0,
+        "RTDRemark": "Meierhöfer Gang",
+        "RTDeRestDate": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.975537,
+          50.270046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "RTDCode": 1433,
+        "RTDName": "Vierzehnheiligen",
+        "RTDeSequence": 6,
+        "RTDeVisitDate": "",
+        "RTDeRestDays": null,
+        "RTDeTravelDays": null,
+        "RTDeRelaxDays": null,
+        "RTDeDistance": 28.0,
+        "RTDRemark": "Kirche",
+        "RTDeRestDate": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.052892,
+          50.1166051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "RTDCode": 1033,
+        "RTDName": "Bayreuth",
+        "RTDeSequence": 7,
+        "RTDeVisitDate": "",
+        "RTDeRestDays": null,
+        "RTDeTravelDays": null,
+        "RTDeRelaxDays": null,
+        "RTDeDistance": 86.0,
+        "RTDRemark": "Stadtbesichtigung",
+        "RTDeRestDate": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5743543,
+          49.9446345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "RTDCode": 1155,
+        "RTDName": "Graz, Am Katzelbach",
+        "RTDeSequence": 8,
+        "RTDeVisitDate": "",
+        "RTDeRestDays": null,
+        "RTDeTravelDays": null,
+        "RTDeRelaxDays": null,
+        "RTDeDistance": 558.0,
+        "RTDRemark": "Marathon",
+        "RTDeRestDate": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.394117,
+          47.024923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "RTDCode": 1335,
+        "RTDName": "Reker Weigheim",
+        "RTDeSequence": 9,
+        "RTDeVisitDate": "",
+        "RTDeRestDays": null,
+        "RTDeTravelDays": null,
+        "RTDeRelaxDays": null,
+        "RTDeDistance": 717.0,
+        "RTDRemark": "vor der Garage",
+        "RTDeRestDate": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6052313,
+          48.0624607
+        ]
+      }
+    }
+  ]
+}
