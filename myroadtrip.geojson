@@ -1,0 +1,764 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.3910029,
+          49.0267603
+        ]
+      },
+      "properties": {
+        "RDSequence": "10",
+        "RDVisitdate": "24-Apr-26",
+        "State": "Deutschland",
+        "Type": "Stellplatz",
+        "RDRestdays": "0",
+        "RDTraveldays": "",
+        "RDRelaxdays": "",
+        "RDDistance": "",
+        "Web Page": "",
+        "Remark": "WoMo Heimat",
+        "Name": "Nordstadt Karlsruhe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          10.107426,
+          49.96535
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "RDSequence": "20",
+        "RDVisitdate": "24-Apr-26",
+        "State": "Deutschland",
+        "Type": "Friends",
+        "RDRestdays": "3",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "211",
+        "Web Page": "www.tsvessleben.de",
+        "Remark": "Elisabeth",
+        "Name": "TSV 1928 Essleben e.V."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.1014719,
+          54.1434377
+        ]
+      },
+      "properties": {
+        "RDSequence": "40",
+        "RDVisitdate": "29-Apr-26",
+        "State": "Deutschland",
+        "Type": "Ferry",
+        "RDRestdays": "0",
+        "RDTraveldays": "2",
+        "RDRelaxdays": "0",
+        "RDDistance": "653",
+        "Web Page": "faehren.net",
+        "Remark": "Hafen",
+        "Name": "Rostock Hafen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.1498713,
+          55.3721385
+        ]
+      },
+      "properties": {
+        "RDSequence": "50",
+        "RDVisitdate": "30-Apr-26",
+        "State": "Schweden",
+        "Type": "Ferry",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "254",
+        "Web Page": "www.ttline.com",
+        "Remark": "Hafen",
+        "Name": "Trelleborg Hafen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7864352,
+          55.42487999999999
+        ]
+      },
+      "properties": {
+        "RDSequence": "70",
+        "RDVisitdate": "01-Mai-26",
+        "State": "Schweden",
+        "Type": "Stellplatz",
+        "RDRestdays": "1",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "60",
+        "Web Page": "www.mobile-freiheit.net",
+        "Remark": "Bunte Stadt",
+        "Name": "Ystad"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.0540091,
+          55.3828668
+        ]
+      },
+      "properties": {
+        "RDSequence": "90",
+        "RDVisitdate": "03-Mai-26",
+        "State": "Schweden",
+        "Type": "VistaPoint",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "21",
+        "Web Page": "www.visitystadosterlen.se",
+        "Remark": "Die Steine von Ale",
+        "Name": "Ales stenar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5675191,
+          56.1731357
+        ]
+      },
+      "properties": {
+        "RDSequence": "110",
+        "RDVisitdate": "04-Mai-26",
+        "State": "Schweden",
+        "Type": "Campground",
+        "RDRestdays": "2",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "200",
+        "Web Page": "www.dragso.se",
+        "Remark": "Dragso",
+        "Name": "Karlskrona"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6440886,
+          56.8705963
+        ]
+      },
+      "properties": {
+        "RDSequence": "130",
+        "RDVisitdate": "07-Mai-26",
+        "State": "Schweden",
+        "Type": "VistaPoint",
+        "RDRestdays": "5",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "126",
+        "Web Page": "www.borgholmsslott.se",
+        "Remark": "Festung",
+        "Name": "Schloss Borgholm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.070904,
+          59.319695
+        ]
+      },
+      "properties": {
+        "RDSequence": "150",
+        "RDVisitdate": "14-Mai-26",
+        "State": "Schweden",
+        "Type": "VistaPoint",
+        "RDRestdays": "2",
+        "RDTraveldays": "2",
+        "RDRelaxdays": "0",
+        "RDDistance": "442",
+        "Web Page": "stadsmuseet.stockholm",
+        "Remark": "Stadtmuseum",
+        "Name": "Stockholm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.6289529,
+          59.8505732
+        ]
+      },
+      "properties": {
+        "RDSequence": "200",
+        "RDVisitdate": "17-Mai-26",
+        "State": "Schweden",
+        "Type": "Nationalpark",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "74",
+        "Web Page": "destinationuppsala.se",
+        "Remark": "Botanischer Garten",
+        "Name": "Uppsala"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0688905,
+          61.3067293
+        ]
+      },
+      "properties": {
+        "RDSequence": "220",
+        "RDVisitdate": "18-Mai-26",
+        "State": "Schweden",
+        "Type": "Campground",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "185",
+        "Web Page": "",
+        "Remark": "Soderhamn",
+        "Name": "Soderhamns Citycamping Stellplats"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.950917,
+          64.750244
+        ]
+      },
+      "properties": {
+        "RDSequence": "240",
+        "RDVisitdate": "20-Mai-26",
+        "State": "Schweden",
+        "Type": "City",
+        "RDRestdays": "0",
+        "RDTraveldays": "2",
+        "RDRelaxdays": "0",
+        "RDDistance": "530",
+        "Web Page": "",
+        "Remark": "Schwedens groesste Kirche",
+        "Name": "Skelleftea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.120217,
+          68.150924
+        ]
+      },
+      "properties": {
+        "RDSequence": "300",
+        "RDVisitdate": "22-Mai-26",
+        "State": "Finland",
+        "Type": "Campground",
+        "RDRestdays": "0",
+        "RDTraveldays": "2",
+        "RDRelaxdays": "0",
+        "RDDistance": "494",
+        "Web Page": "",
+        "Remark": "mitten in der Wildnis",
+        "Name": "KYRoN LOMA SOITA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.7832716,
+          71.1708799
+        ]
+      },
+      "properties": {
+        "RDSequence": "500",
+        "RDVisitdate": "24-Mai-26",
+        "State": "Norwegen",
+        "Type": "VistaPoint",
+        "RDRestdays": "1",
+        "RDTraveldays": "2",
+        "RDRelaxdays": "0",
+        "RDDistance": "506",
+        "Web Page": "visitnordkapp.net",
+        "Remark": "Nordkap Final Destination",
+        "Name": "Nordkap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6819665,
+          70.66343820000002
+        ]
+      },
+      "properties": {
+        "RDSequence": "520",
+        "RDVisitdate": "26-Mai-26",
+        "State": "Norwegen",
+        "Type": "VistaPoint",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "205",
+        "Web Page": "",
+        "Remark": "",
+        "Name": "Hammerfest"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.9553238,
+          69.6492047
+        ]
+      },
+      "properties": {
+        "RDSequence": "540",
+        "RDVisitdate": "28-Mai-26",
+        "State": "Norwegen",
+        "Type": "VistaPoint",
+        "RDRestdays": "0",
+        "RDTraveldays": "2",
+        "RDRelaxdays": "0",
+        "RDDistance": "442",
+        "Web Page": "",
+        "Remark": "",
+        "Name": "Tromso"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.6305369,
+          69.2631834
+        ]
+      },
+      "properties": {
+        "RDSequence": "560",
+        "RDVisitdate": "29-Mai-26",
+        "State": "Norwegen",
+        "Type": "VistaPoint",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "122",
+        "Web Page": "",
+        "Remark": "",
+        "Name": "Senja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7899459,
+          68.4326233
+        ]
+      },
+      "properties": {
+        "RDSequence": "580",
+        "RDVisitdate": "30-Mai-26",
+        "State": "Norwegen",
+        "Type": "VistaPoint",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "323",
+        "Web Page": "",
+        "Remark": "Hessand Beach",
+        "Name": "Trollfjord"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.1106351,
+          67.9410865
+        ]
+      },
+      "properties": {
+        "RDSequence": "600",
+        "RDVisitdate": "31-Mai-26",
+        "State": "Norwegen",
+        "Type": "VistaPoint",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "150",
+        "Web Page": "",
+        "Remark": "",
+        "Name": "Sakrisoy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.9443152,
+          66.8165148
+        ]
+      },
+      "properties": {
+        "RDSequence": "620",
+        "RDVisitdate": "01-Jun-26",
+        "State": "Norwegen",
+        "Type": "VistaPoint",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "239",
+        "Web Page": "",
+        "Remark": "",
+        "Name": "Glomfjord"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.90846,
+          66.7303116
+        ]
+      },
+      "properties": {
+        "RDSequence": "630",
+        "RDVisitdate": "02-Jun-26",
+        "State": "Norwegen",
+        "Type": "VistaPoint",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "15",
+        "Web Page": "",
+        "Remark": "",
+        "Name": "Svartisen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.6720228,
+          62.5002408
+        ]
+      },
+      "properties": {
+        "RDSequence": "640",
+        "RDVisitdate": "06-Jun-26",
+        "State": "Norwegen",
+        "Type": "Campground",
+        "RDRestdays": "0",
+        "RDTraveldays": "3",
+        "RDRelaxdays": "1",
+        "RDDistance": "937",
+        "Web Page": "",
+        "Remark": "",
+        "Name": "Trollstigen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5621979,
+          61.8380153
+        ]
+      },
+      "properties": {
+        "RDSequence": "660",
+        "RDVisitdate": "07-Jun-26",
+        "State": "Norwegen",
+        "Type": "NationalPark",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "188",
+        "Web Page": "",
+        "Remark": "",
+        "Name": "Jotunheimen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.7537182,
+          61.0519202
+        ]
+      },
+      "properties": {
+        "RDSequence": "680",
+        "RDVisitdate": "08-Jun-26",
+        "State": "Norwegen",
+        "Type": "VistaPoint",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "215",
+        "Web Page": "",
+        "Remark": "",
+        "Name": "Borgund"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.634272,
+          61.1728322
+        ]
+      },
+      "properties": {
+        "RDSequence": "685",
+        "RDVisitdate": "09-Jun-26",
+        "State": "Norwegen",
+        "Type": "VistaPoint",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "92",
+        "Web Page": "",
+        "Remark": "",
+        "Name": "Sognefjord"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.2018247,
+          60.3875191
+        ]
+      },
+      "properties": {
+        "RDSequence": "690",
+        "RDVisitdate": "10-Jun-26",
+        "State": "Norwegen",
+        "Type": "VistaPoint",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "145",
+        "Web Page": "",
+        "Remark": "",
+        "Name": "Hardangerfjord"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3220544,
+          60.39126279999999
+        ]
+      },
+      "properties": {
+        "RDSequence": "700",
+        "RDVisitdate": "11-Jun-26",
+        "State": "Norwegen",
+        "Type": "VistaPoint",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "83",
+        "Web Page": "",
+        "Remark": "",
+        "Name": "Bergen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1880793,
+          58.9867417
+        ]
+      },
+      "properties": {
+        "RDSequence": "720",
+        "RDVisitdate": "12-Jun-26",
+        "State": "Norwegen",
+        "Type": "VistaPoint",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "264",
+        "Web Page": "",
+        "Remark": "",
+        "Name": "Preikestolen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7312704,
+          59.9121746
+        ]
+      },
+      "properties": {
+        "RDSequence": "750",
+        "RDVisitdate": "14-Jun-26",
+        "State": "Norwegen",
+        "Type": "City",
+        "RDRestdays": "1",
+        "RDTraveldays": "2",
+        "RDRelaxdays": "0",
+        "RDDistance": "561",
+        "Web Page": "",
+        "Remark": "Oslo",
+        "Name": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.276192,
+          58.271677
+        ]
+      },
+      "properties": {
+        "RDSequence": "760",
+        "RDVisitdate": "16-Jun-26",
+        "State": "Schweden",
+        "Type": "Nationalpark",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "252",
+        "Web Page": "https://saabcarmuseum.se/en/",
+        "Remark": "SAAB Museum",
+        "Name": "Saab Car Museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9729997,
+          57.709123
+        ]
+      },
+      "properties": {
+        "RDSequence": "770",
+        "RDVisitdate": "17-Jun-26",
+        "State": "Schweden",
+        "Type": "City",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "73",
+        "Web Page": "",
+        "Remark": "Göteborg",
+        "Name": "Göteborgs Centralstation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5435711,
+          57.43462029999999
+        ]
+      },
+      "properties": {
+        "RDSequence": "800",
+        "RDVisitdate": "18-Jun-26",
+        "State": "Danmark",
+        "Type": "Ferry",
+        "RDRestdays": "0",
+        "RDTraveldays": "1",
+        "RDRelaxdays": "0",
+        "RDDistance": "98",
+        "Web Page": "",
+        "Remark": "Hafen",
+        "Name": "Frederikshavn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.3910029,
+          49.0267603
+        ]
+      },
+      "properties": {
+        "RDSequence": "990",
+        "RDVisitdate": "24-Jun-26",
+        "State": "Deutschland",
+        "Type": "Stellplatz",
+        "RDRestdays": "0",
+        "RDTraveldays": "4",
+        "RDRelaxdays": "1",
+        "RDDistance": "1120",
+        "Web Page": "",
+        "Remark": "WoMo Heimat",
+        "Name": "Nordstadt Karlsruhe"
+      }
+    }
+  ]
+}
